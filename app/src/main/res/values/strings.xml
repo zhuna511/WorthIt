@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">Worth It</string>
+
+    <string name="tab_wishlist">冷静箱</string>
+    <string name="tab_assets">我的资产</string>
+    <string name="tab_insights">消费看板</string>
+
+    <string name="wishlist_placeholder">这里将用来记录想买的东西和冷静倒计时</string>
+    <string name="assets_placeholder">这里将用来管理已购大件和订阅的持有成本</string>
+    <string name="insights_placeholder">这里将用来统计消费投入与拔草省钱情况</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
