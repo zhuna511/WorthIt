@@ -31,11 +31,7 @@ public class MainActivity extends AppCompatActivity {
         viewPager2.setAdapter(pageAdapter);
 
         TabLayout tabLayout = findViewById(R.id.tab_layout);
-        int[] tabTitles = {
-                R.string.tab_wishlist,
-                R.string.tab_assets,
-                R.string.tab_insights
-        };
+        int[] tabTitles = {R.string.tab_wishlist, R.string.tab_assets, R.string.tab_insights};
 
         new TabLayoutMediator(tabLayout, viewPager2, new TabLayoutMediator.TabConfigurationStrategy() {
             @Override

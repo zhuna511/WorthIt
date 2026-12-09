@@ -2,4 +2,26 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+<!--    橙黄 + 奶油纸感-->
+    <color name="brand_primary">#BA5210</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#FFF0E0</color>
+    <color name="brand_on_primary_container">#5A2806</color>
+
+    <color name="brand_secondary">#E0911F</color>
+    <color name="brand_on_secondary">#221D1A</color>
+    <color name="brand_secondary_container">#FFF5D6</color>
+    <color name="brand_on_secondary_container">#6E4700</color>
+
+    <color name="saving_green">#2A7B52</color>
+    <color name="saving_green_container">#E2F3EA</color>
+
+    <color name="bg_paper">#FAF7F2</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_variant">#F1ECE4</color>
+    <color name="text_primary">#221D1A</color>
+    <color name="text_secondary">#6B615A</color>
+    <color name="outline_sand">#E4DDD3</color>
+    <color name="alert_error">#C0392B</color>
 </resources>
