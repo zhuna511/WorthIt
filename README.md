@@ -28,6 +28,7 @@
 | 2026-12-08 |  搭建主界面与三标签页（ViewPager2 + TabLayout + Fragment）切换| 
 |2026-12-09|配置 Worth It 暖橙黄 Material 3 主题与设计规范|
 | 2026-12-12 | 实现 SQLite 双表数据库（DBHelper）及冷静箱、资产实体类 |
+| 2026-12-13 | 实现冷静箱与资产数据库操作类WishlistManager、AssetManager |
 
 > 注：后续每完成一个功能模块将同步更新上表，并在 Git 提交记录中保留详细变更。
 
