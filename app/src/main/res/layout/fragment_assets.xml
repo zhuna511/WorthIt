@@ -1,22 +1,151 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/bg_paper"
+    android:orientation="vertical"
+    android:padding="16dp"
     tools:context=".AssetsFragment">
 
-    <TextView
-        android:layout_width="wrap_content"
+<!--    顶部卡片 -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/tab_assets"
-        android:textSize="22sp" />
+        app:cardBackgroundColor="@color/brand_primary"
+        app:cardCornerRadius="20dp">
 
-    <TextView
-        android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="在用资产总投入"
+                        android:textColor="@color/brand_primary_container"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/tv_total_spend"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="¥0.00"
+                        android:textColor="@color/brand_on_primary"
+                        android:textSize="24sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="综合日均成本"
+                        android:textColor="@color/brand_primary_container"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/tv_total_daily"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="¥0.00/天"
+                        android:textColor="@color/brand_secondary_container"
+                        android:textSize="24sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_asset_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="当前共 0 件正在使用"
+                android:textColor="@color/brand_primary_container"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+    <!-- 搜索框 + 分类筛选 -->
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/et_search"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:hint="搜索资产名称..."
+            android:singleLine="true"
+            android:textSize="14sp" />
+
+        <Spinner
+            android:id="@+id/sp_filter_category"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+
+<!--    资产列表 -->
+    <ListView
+        android:id="@+id/lv_assets"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="12dp" />
+
+    <!-- 空提示 -->
+    <TextView
+        android:id="@+id/tv_asset_empty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
         android:gravity="center"
-        android:text="@string/assets_placeholder"
-        android:textSize="14sp" />
+        android:text="还没有资产记录，点下方添加一个吧~~"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+
+    <!-- 底部新增按钮 -->
+    <Button
+        android:id="@+id/btn_add_asset"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/brand_primary"
+        android:text="+ 添加资产 / 订阅"
+        android:textColor="@color/brand_on_primary"
+        android:textSize="16sp" />
 
 </LinearLayout>
