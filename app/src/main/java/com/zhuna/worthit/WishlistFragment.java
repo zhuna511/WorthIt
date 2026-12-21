@@ -1,7 +1,9 @@
 package com.zhuna.worthit;
 
 import android.app.AlertDialog;
+import android.content.Context;
 import android.content.DialogInterface;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
@@ -173,6 +175,17 @@ public class WishlistFragment extends Fragment {
             if (editItem.getCooldownHours() == 24) {
                 rgCooldown.check(R.id.rb_24h);
             } else if (editItem.getCooldownHours() == 72) {
+                rgCooldown.check(R.id.rb_72h);
+            } else {
+                rgCooldown.check(R.id.rb_48h);
+            }} else {
+            // 新增时，读取看板页里设置的默认冷静时长
+            SharedPreferences prefs = requireContext().getSharedPreferences(
+                    InsightsFragment.PREFS_NAME, Context.MODE_PRIVATE);
+            int defaultHours = prefs.getInt(InsightsFragment.KEY_DEFAULT_COOLDOWN, 48);
+            if (defaultHours == 24) {
+                rgCooldown.check(R.id.rb_24h);
+            } else if (defaultHours == 72) {
                 rgCooldown.check(R.id.rb_72h);
             } else {
                 rgCooldown.check(R.id.rb_48h);
