@@ -28,7 +28,7 @@ public class InsightsFragment extends Fragment {
     public static final String KEY_DEFAULT_COOLDOWN = "default_cooldown_hours";
 
     private static final String[] CATEGORIES = {"数码", "服饰", "学习", "生活", "其他"};
-    private static final String[] COLOR_DOTS = {"🟠", "🟡", "🟢", "🔴", "🟤"};
+    private static final String[] COLOR_DOTS = {"·", "·", "·", "·", "·"};
     private static final long ONE_DAY_MS = 24L * 3600L * 1000L;
 
     private TextView tvInsightSpend;
@@ -201,7 +201,7 @@ public class InsightsFragment extends Fragment {
             } else if (item.getBillingMode() == AssetItem.MODE_BY_DAY) {
                 long days = (now - item.getPurchaseDate()) / ONE_DAY_MS + 1;
                 double daily = getDailyCost(item, now);
-                if (days >= 7 && daily >= 30.0) {
+                if (days >= 30 && daily >= 20.0) {
                     if (dustText.length() > 0) {
                         dustText.append("\n");
                     }

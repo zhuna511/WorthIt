@@ -9,22 +9,25 @@
     android:padding="16dp"
     tools:context=".WishlistFragment">
 
-
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:cardBackgroundColor="@color/brand_primary"
-        app:cardCornerRadius="20dp">
+        app:cardBackgroundColor="@color/surface_card"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/outline_sand"
+        app:strokeWidth="1dp">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="20dp">
+            android:padding="18dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:gravity="center_vertical"
                 android:orientation="horizontal">
 
                 <LinearLayout
@@ -37,8 +40,8 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="正在冷静"
-                        android:textColor="@color/brand_primary_container"
-                        android:textSize="14sp" />
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp" />
 
                     <TextView
                         android:id="@+id/tv_cooling_count"
@@ -46,10 +49,16 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="0 件"
-                        android:textColor="@color/brand_on_primary"
-                        android:textSize="26sp"
+                        android:textColor="@color/text_primary"
+                        android:textSize="24sp"
                         android:textStyle="bold" />
                 </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@color/outline_sand" />
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -61,41 +70,47 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="累计拔草省下"
-                        android:textColor="@color/brand_primary_container"
-                        android:textSize="14sp" />
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp" />
 
                     <TextView
                         android:id="@+id/tv_saved_amount"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
-                        android:text="¥0"
-                        android:textColor="@color/brand_secondary_container"
-                        android:textSize="26sp"
+                        android:text="¥0.00"
+                        android:textColor="@color/saving_green"
+                        android:textSize="24sp"
                         android:textStyle="bold" />
                 </LinearLayout>
             </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="14dp"
+                android:background="@color/outline_sand" />
 
             <TextView
                 android:id="@+id/tv_saved_hint"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="已成功拔草 0 次，给冲动留 48 小时"
-                android:textColor="@color/brand_primary_container"
+                android:text="已成功拔草 0 次，给冲动留点时间"
+                android:textColor="@color/text_secondary"
                 android:textSize="12sp" />
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
-
 
     <ListView
         android:id="@+id/lv_wishlist"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="14dp"
         android:layout_weight="1"
         android:divider="@android:color/transparent"
-        android:dividerHeight="12dp" />
+        android:dividerHeight="10dp"
+        android:scrollbars="none" />
 
     <TextView
         android:id="@+id/tv_empty"
@@ -108,7 +123,6 @@
         android:textSize="14sp"
         android:visibility="gone" />
 
-
     <Button
         android:id="@+id/btn_add_wishlist"
         android:layout_width="match_parent"
@@ -117,6 +131,6 @@
         android:backgroundTint="@color/brand_primary"
         android:text="+ 记下想买的东西"
         android:textColor="@color/brand_on_primary"
-        android:textSize="16sp" />
+        android:textSize="15sp" />
 
 </LinearLayout>
